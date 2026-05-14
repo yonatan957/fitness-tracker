@@ -1,0 +1,10 @@
+# Local-only Gemini CLI files
+.gemini/memory/
+*.skill
+
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+.DS_Store
